@@ -1,20 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CNATC</title>
-  <link rel="icon" href="data:,">
   <style>
-    body {
-      background: #fff;
-      color: #000;
-    }
+    body { background: #fff; color: #000; }
     @media (prefers-color-scheme: dark) {
-      body {
-        background: #121212;
-        color: #fff;
-      }
+      body { background: #121212; color: #fff; }
     }
   </style>
 </head>
@@ -22,11 +15,11 @@
   <h1>CNATC</h1>
   <p>The Coordinating Network for Applied Technology Cooperation</p>
   <p>Site under construction. Contact: <a href="mailto:lemmatizer@cnatc.net">lemmatizer@cnatc.net</a></p>
-  <p><a href="/contact">Contact</a> · <a href="/privacy">Privacy</a></p>
+  <p><a href="/contact">Contact</a> &middot; <a href="/privacy">Privacy</a></p>
 
   <script>
-    if (location.hostname.toLowerCase() !== "cnatc.net") {
-      location.replace(`https://cnatc.net${location.pathname}${location.search}${location.hash}`);
+    if (location.hostname !== "cnatc.net") {
+      location.replace("https://cnatc.net" + location.pathname + location.search + location.hash);
     }
   </script>
 </body>
