@@ -1,35 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - CNATC</title>
-  <link rel="icon" href="data:,">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy - CNATC</title>
   <style>
-    body {
-      background: #fff;
-      color: #000;
-    }
+    body { background: #fff; color: #000; }
     @media (prefers-color-scheme: dark) {
-      body {
-        background: #121212;
-        color: #fff;
-      }
+      body { background: #121212; color: #fff; }
     }
   </style>
 </head>
 <body>
   <p><a href="/">Home</a></p>
-  <hr>
-  <h1>Privacy Policy</h1>
-  <p>Last updated: December 2026</p>
-  <p>We do not use tracking cookies, analytics, or collect personal data when you browse this site.</p>
-  <p>If you contact us by email, we only use your address to reply to your message.</p>
-  <p>Questions? Email <a href="mailto:lemmatizer@cnatc.net">lemmatizer@cnatc.net</a>.</p>
+  <h1>Privacy</h1>
+  <p>Updated December 2026.</p>
+  <p>This site does not use cookies, analytics, or collect visitor data. If you email us, your address is only used to reply.</p>
+  <p>Contact: <a href="mailto:lemmatizer@cnatc.net">lemmatizer@cnatc.net</a></p>
 
   <script>
-    if (location.hostname.toLowerCase() !== "cnatc.net") {
-      location.replace(`https://cnatc.net${location.pathname}${location.search}${location.hash}`);
+    if (location.hostname !== "cnatc.net") {
+      location.replace("https://cnatc.net" + location.pathname + location.search + location.hash);
     }
   </script>
 </body>
